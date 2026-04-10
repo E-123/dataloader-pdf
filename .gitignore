@@ -75,4 +75,3 @@ logs/
 # Configuration files
 .claude/settings.local.json
 .claude/plans/
-
